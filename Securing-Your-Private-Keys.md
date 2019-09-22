@@ -9,7 +9,7 @@ The crucial idea you need to understand is the public and private key cryptograp
 
 Important implication of the above is: **You own your money as long as you own your keys**
 
-Essential thing about Coffee Wallet is that your private keys are generated and stored only on your device. This makes you in total control of your wallets but also makes you the only one responsible for keeping those secure. We can not restore your wallets if you lose your password. We don't even know which and how many coins you have.
+Essential thing about Coffee Wallet is that your private keys are generated and stored only on your device. This makes you in total control of your wallets but also makes you the only one responsible for keeping them secure. We cannot restore your wallets if you lose your password. We don't even know which and how many coins you have.
 
 ## 12-word mnemonic password
 
@@ -21,6 +21,6 @@ Please see https://github.com/6102bitcoin/FAQ/blob/master/seed.md for detailed i
 
 ## recovering wallets
 
-In case you loose / break your device just install Coffee Wallet on other device and select "recover wallet" instead of "create" in the welcome popup. BIP39 is standardized and used in many other software so this 12-word mnemonic should work in other wallets using this standard as well. However there might be tiny differences in implementation or you might need to get the actual private keys to import to other wallets. Use this tool https://wallet.coffee/recover.html to generate your private/public keys for all supported wallets.
+In case you loose / break your device just install Coffee Wallet on the other device and select "recover wallet" instead of "create" in the welcome popup. BIP39 is standardized and used in many other software so this 12-word mnemonic should work in other wallets using this standard as well. However, there might be tiny differences in implementation or you might need to get the actual private keys to import to other wallets. Use this tool https://wallet.coffee/recover.html to generate your private/public keys for all supported wallets.
 
 
