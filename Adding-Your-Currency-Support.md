@@ -4,7 +4,7 @@ Coffee Wallet aims to be an unbiased tool for interacting with blockchains.
 However to avoid garbage or obvious scam coins we will moderate what is being added.
 We don't require your coin to have large market capitalization / user base but it would be nice if it is:
 
-* **Decentralized** and have an **Open Source** client
+* **decentralized** and have an **Open Source** client
 * **not** a "get rich quick" scheme, scam or a rip off other coin.
 * in any way different from other currencies.
 
