@@ -12,4 +12,4 @@ Production version: COMMING SOON
 
 ## Installing as application
 
-Click "ADD TO HOME" button to install Coffee Wallet on your desktop or home screen.
+Click "ADD TO HOME" button to install Coffee Wallet on your desktop or home screen. Installation procedure might look differently depending on your system.
