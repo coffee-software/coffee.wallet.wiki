@@ -1,3 +1,5 @@
+**Warning: desktop version was deprecated in favour of PWA version!**
+
 **Warning: desktop version is experimental!**
 
 To run Coffee Wallet on desktop, download version for your OS, unzip and run executable ("coffeewallet" for Linux, "coffeewallet.exe" for Windows or "Electron" for Mac):
