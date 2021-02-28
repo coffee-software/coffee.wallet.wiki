@@ -1,4 +1,4 @@
-**Warning: desktop version was deprecated in favour of PWA version!**
+**Warning: desktop version was deprecated in favour of [PWA version](https://github.com/fsw/coffee.wallet/wiki/Coffee-Wallet-PWA)!**
 
 **Warning: desktop version is experimental!**
 
