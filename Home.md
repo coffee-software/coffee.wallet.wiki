@@ -7,4 +7,4 @@
 * Using Exchange [TODO]
 ## Other topics:
 * [Adding Your Currency Support](https://github.com/fsw/coffee.wallet/wiki/Adding-Your-Currency-Support).
-* [Coffee Wallet on Desktop](https://github.com/fsw/coffee.wallet/wiki/Coffee-Wallet-on-Desktop).
+* [Coffee Wallet as PWA](https://github.com/fsw/coffee.wallet/wiki/Coffee-Wallet-PWA).
