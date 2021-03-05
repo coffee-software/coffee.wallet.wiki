@@ -1,6 +1,5 @@
-**Warning: desktop version was deprecated in favour of [PWA version](https://github.com/fsw/coffee.wallet/wiki/Coffee-Wallet-PWA)!**
-
-**Warning: desktop version is experimental!**
+**Warning: desktop version was deprecated in favour of [PWA version](https://github.com/fsw/coffee.wallet/wiki/Coffee-Wallet-PWA) and future Electrino version. Electron version was removed in commit [e9e5002](https://github.com/fsw/coffee.wallet/commit/e9e5002818d77dd3e6ff48909d5d6df1afced294) this page is just left here for reference.
+**
 
 To run Coffee Wallet on desktop, download version for your OS, unzip and run executable ("coffeewallet" for Linux, "coffeewallet.exe" for Windows or "Electron" for Mac):
 
