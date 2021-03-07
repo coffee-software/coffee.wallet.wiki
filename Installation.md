@@ -11,16 +11,21 @@ If you would like to test BETA version (unstable) on your device, please click "
 You can also download signed APKs directly:
 
 Stable version:
+
 https://wallet.coffee/downloads/coffee.prod.apk
+
 Beta version:
+
 https://wallet.coffee/downloads/coffee.beta.apk
 
 # Progressive Web App
 
 Stable version:
+
 https://app.wallet.coffee/
 
 Beta version:
+
 https://beta.wallet.coffee/
 
 # Building
