@@ -1,4 +1,5 @@
 ## Coffee Wallet User Guide:
+* [Installation](https://github.com/fsw/coffee.wallet/wiki/Installation).
 * [Securing Your Private Keys](https://github.com/fsw/coffee.wallet/wiki/Securing-Your-Private-Keys).
 * Sending payments [TODO]
 * Receiving and sending payment requests [TODO]
